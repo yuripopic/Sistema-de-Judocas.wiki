@@ -49,7 +49,7 @@
 
 ***
 
-## Caso de uso E4 – Cadastrar Professor
+## Caso de uso E4 – Adicionar Professor 
 
 | **Caso de Uso**      | E4 - Adicionar Professor                                   |
 |----------------------|------------------------------------------------------------|
