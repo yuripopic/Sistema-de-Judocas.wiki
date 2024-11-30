@@ -1,4 +1,4 @@
-## Documentação do Sistema Judocas
+### Documentação do Sistema Judocas
 - [Home](https://github.com/yuripopic/Sistema-de-Judocas/wiki)
 - [Casos de Uso](https://github.com/yuripopic/Sistema-de-Judocas/wiki/Casos-de-uso)
 - [Diagrama de Domínio](https://github.com/yuripopic/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
