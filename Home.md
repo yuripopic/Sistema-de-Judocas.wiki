@@ -3,7 +3,7 @@
 Welcome to the Sistema-de-Judocas wiki!
 
 
-## Integrantes
+## INTEGRANTES
 
 - [Yuri Popic](https://github.com/yuripopic)
 - [Lucas Forge Freo](https://github.com/forgelucas)
