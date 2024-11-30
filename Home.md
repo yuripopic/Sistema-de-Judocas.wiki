@@ -1,6 +1,6 @@
 ## 1. SISTEMA DE JUDOCAS
 
-Welcome to the Sistema-de-Judocas wiki!
+Bem vindo à Wiki Do Sistema de Judocas. Este é um projeto com o objetivo de aplicar os conceitos da disciplina CC8550 - Simulação e Teste de Software.
 
 
 ## 2. INTEGRANTES
