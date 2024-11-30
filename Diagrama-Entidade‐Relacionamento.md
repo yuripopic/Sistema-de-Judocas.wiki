@@ -1,1 +1,2 @@
+## 1. DIAGRAMA DE ENTIDADE-RELACIONAMENTO
 ![diagrama entidade-relacionamento](https://github.com/yuripopic/Sistema-de-Judocas/blob/master/documentos/DiagramasJude/Diagrama%20Entidade-Relacionamento.png)
