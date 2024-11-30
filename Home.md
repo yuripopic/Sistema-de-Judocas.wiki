@@ -8,3 +8,5 @@ Bem vindo à Wiki Do Sistema de Judocas. Este é um projeto com o objetivo de ap
 - [Yuri Popic](https://github.com/yuripopic)
 - [Lucas Forge Freo](https://github.com/forgelucas)
 - [Filipe Bruhns Pio Pedroso](https://github.com/filipe-pedroso)
+
+## 3. Sumário
