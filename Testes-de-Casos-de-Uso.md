@@ -66,7 +66,7 @@ Cenários | 1 | 2
 Dados Aluno | Encontrado | Não encontrado
 Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
-### Tabela de Decisão
+### Roteiro de teste
 
 
 ***
@@ -74,11 +74,31 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E3 – Atualizar Aluno 
 
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
 
 ***
 
 
 # Caso de uso E4 – Adicionar Professor 
+
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
 
 
 ***
@@ -86,11 +106,31 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E5 – Buscar Professor
 
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
 
 ***
 
 
 # Caso de uso E6 – Atualizar Professor
+
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
 
 
 ***
@@ -98,14 +138,44 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E7 – Adicionar Entidade
 
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
 
 ***
 
 
 # Caso de uso E8 – Buscar Entidade
 
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
 
 ***
 
 
 # Caso de uso E9 – Atualizar Entidade
+
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
