@@ -104,8 +104,8 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção d
 Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
 Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
-Dados do Aluno | Válidos | Válidos | Inválidos | Incompleto
-Pós-condição | Atualização confirmada. | O sistema retorna uma lista de possíveis alunos | Erro: Dados inválidos. Solicita correção dos dados | Erro: Dados incompletos. Solicita fornecimento dos dados
+Dados Aluno | Válido | Válido | Inválido | Incompleto
+Pós-condição | Atualização confirmada. | O sistema retorna resultados obtidos | Erro: Dados inválidos.<br> Solicita correção dos dados | Erro: Dados incompletos.<br> Solicita dados obrigatórios
 
 ### Roteiro de teste
 
