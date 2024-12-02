@@ -21,26 +21,9 @@
 
 ***
 
-### Caso de uso E2 - Buscar Aluno  
+### Caso de uso E2 – Atualizar Aluno   
 
-| **Caso de Uso**      | E2 - Buscar Aluno                                        |
-|----------------------|---------------------------------------------------------|
-| **Descrição**         | Pesquisa por alunos cadastrados no sistema             |
-| **Ator(es)**          | Primário: Secretário                                    |
-| **Prioridade**        | Alta                                                    |
-| **Risco**             | Baixo                                                   |
-| **Pre-condições / Suposições** | 1. Já existem alunos cadastrados no sistema;<br>2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal. |
-| **Trigger**           | O Secretário necessita dos dados de um aluno;<br>Atualização de aluno; |
-| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;<br>2. O Sistema exibe a tela de busca de alunos;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. |
-| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Aluno com os dados informados<br>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 2. |
-| **Pós-condições**     | -                                                       |
-| **Requisitos não funcionais relacionados** | E1-1. Performance                              |
-
-***
-
-### Caso de uso E3 – Atualizar Aluno   
-
-| **Caso de Uso**      | E3 – Atualizar Aluno                                       |
+| **Caso de Uso**      | E2 – Atualizar Aluno                                       |
 |----------------------|-----------------------------------------------------------|
 | **Descrição**         | Atualiza os dados pessoais de um aluno previamente cadastrado no sistema. |
 | **Ator(es)**          | Primário: Secretário<br>Secundário: Aluno, Professor     |
@@ -55,9 +38,27 @@
 
 ***
 
-### Caso de uso E4 – Adicionar Professor 
+### Caso de uso E4 - Buscar Aluno  
 
-| **Caso de Uso**      | E4 - Adicionar Professor                                   |
+| **Caso de Uso**      | E4 - Buscar Aluno                                        |
+|----------------------|---------------------------------------------------------|
+| **Descrição**         | Pesquisa por alunos cadastrados no sistema             |
+| **Ator(es)**          | Primário: Secretário                                    |
+| **Prioridade**        | Alta                                                    |
+| **Risco**             | Baixo                                                   |
+| **Pre-condições / Suposições** | 1. Já existem alunos cadastrados no sistema;<br>2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger**           | O Secretário necessita dos dados de um aluno;<br>Atualização de aluno; |
+| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema;<br>2. O Sistema exibe a tela de busca de alunos;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. |
+| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Aluno com os dados informados<br>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 2. |
+| **Pós-condições**     | -                                                       |
+| **Requisitos não funcionais relacionados** | E1-1. Performance                              |
+
+
+***
+
+### Caso de uso E5 – Adicionar Professor 
+
+| **Caso de Uso**      | E5 - Adicionar Professor                                   |
 |----------------------|------------------------------------------------------------|
 | **Descrição**         | Registra um professor no sistema                           |
 | **Ator(es)**          | Primário: Secretário<br>Secundário: Professor              |
@@ -69,23 +70,6 @@
 | **Fluxo Alternativo** | 4.4.a O Sistema não encontra nenhum Professor<br>4.4.a.1 O Sistema informa que não encontrou nenhum resultado para aquela busca;<br>4.4.a.2 Retorna para o passo 4.2<br>7.a Dados inválidos foram fornecidos<br>7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>7.a.2 Retorna para o passo 3.<br>7.b Dados obrigatórios não foram fornecidos<br>7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>7.b.2 Retorna para o passo 3. |
 | **Pós-condições**     | -                                                          |
 | **Requisitos não funcionais relacionados** | E1-1. Usabilidade<br>E1-2. Confiabilidade |
-
-***
-
-### Caso de uso E5 – Buscar Professor
-
-| **Caso de Uso**      | E5 - Buscar Professor                                     |
-|----------------------|-----------------------------------------------------------|
-| **Descrição**         | Pesquisa por professores cadastrados no sistema         |
-| **Ator(es)**          | Primário: Secretário                                     |
-| **Prioridade**        | Alta                                                      |
-| **Risco**             | Baixo                                                     |
-| **Pre-condições / Suposições** | 1. Já existem professores cadastrados no sistema;<br>2. O secretário já sabe qual professor vai buscar e algumas informações sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal. |
-| **Trigger**           | O Secretário necessita dos dados de um professor; Atualização de professor |
-| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>2. O Sistema exibe a tela de busca de professores;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando. |
-| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Professor com os dados informados<br>4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 2. |
-| **Pós-condições**     | -                                                         |
-| **Requisitos não funcionais relacionados** | E1-1. Performance |
 
 ***
 
@@ -106,7 +90,24 @@
 
 ***
 
-### Caso de uso E7 – Adicionar Entidade
+### Caso de uso E8 – Buscar Professor
+
+| **Caso de Uso**      | E5 - Buscar Professor                                     |
+|----------------------|-----------------------------------------------------------|
+| **Descrição**         | Pesquisa por professores cadastrados no sistema         |
+| **Ator(es)**          | Primário: Secretário                                     |
+| **Prioridade**        | Alta                                                      |
+| **Risco**             | Baixo                                                     |
+| **Pre-condições / Suposições** | 1. Já existem professores cadastrados no sistema;<br>2. O secretário já sabe qual professor vai buscar e algumas informações sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger**           | O Secretário necessita dos dados de um professor; Atualização de professor |
+| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>2. O Sistema exibe a tela de busca de professores;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando. |
+| **Fluxo Alternativo** | 4.a O Sistema não encontrou nenhum Professor com os dados informados<br>4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 2. |
+| **Pós-condições**     | -                                                         |
+| **Requisitos não funcionais relacionados** | E1-1. Performance |
+
+***
+
+### Caso de uso E9 – Adicionar Entidade
 
 | **Caso de Uso**      | E7 - Adicionar Entidade                                    |
 |----------------------|------------------------------------------------------------|
@@ -123,9 +124,26 @@
 
 ***
 
-### Caso de uso E8 – Buscar Entidade
+### Caso de uso E10 – Atualizar Entidade
 
-| **Caso de Uso**      | E8 - Buscar Entidade                                      |
+| **Caso de Uso**      | E10 - Atualizar Entidade                                 |
+|----------------------|---------------------------------------------------------|
+| **Descrição**         | Atualiza os dados de uma Entidade previamente cadastrada no sistema. |
+| **Ator(es)**          | Primário: Secretário                                    |
+| **Prioridade**        | Alta                                                    |
+| **Risco**             | Baixo                                                   |
+| **Pre-condições / Suposições** | 1. O Secretário está com o sistema iniciado na tela principal. |
+| **Trigger**           | Mudanças nos dados da Entidade são notificados ao Secretário. |
+| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;<br>2. O Sistema exibe a tela de atualização de entidades;<br>3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada;<br>4. O Sistema exibe os dados da Entidade a ser atualizada;<br>5. O Secretário fornece os novos dados da Entidade;<br>6. O Secretário seleciona a opção “Atualizar Dados”;<br>7. O Sistema confirma a atualização dos dados da Entidade; |
+| **Fluxo Alternativo** | 3.a O Secretário não sabe o número de registro da Entidade<br>3.a.1 O Secretário seleciona a opção “Procurar Entidade”;<br>3.a.2 O Sistema mostra a tela de busca de entidades;<br>3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>3.a.4 O Secretário seleciona a opção “Buscar”;<br>3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando;<br>3.a.6 O Secretário seleciona a Entidade que está procurando.<br>6.a Dados inválidos foram fornecidos<br>6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>6.a.2 Retorna para o passo 3.<br>6.b Dados obrigatórios não foram fornecidos<br>6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>6.b.2 Retorna para o passo 3. |
+| **Pós-condições**     | -                                                       |
+| **Requisitos não funcionais relacionados** | E1-1. Usabilidade<br>E1-2. Integridade de Dados |
+
+***
+
+### Caso de uso E12 – Buscar Entidade
+
+| **Caso de Uso**      | E12 - Buscar Entidade                                      |
 |----------------------|-----------------------------------------------------------|
 | **Descrição**         | Pesquisa por entidades cadastradas no sistema            |
 | **Ator(es)**          | Primário: Secretário                                      |
@@ -138,19 +156,4 @@
 | **Pós-condições**     | -                                                         |
 | **Requisitos não funcionais relacionados** | E1-1. Performance |
 
-***
 
-### Caso de uso E9 – Atualizar Entidade
-
-| **Caso de Uso**      | E9 - Atualizar Entidade                                 |
-|----------------------|---------------------------------------------------------|
-| **Descrição**         | Atualiza os dados de uma Entidade previamente cadastrada no sistema. |
-| **Ator(es)**          | Primário: Secretário                                    |
-| **Prioridade**        | Alta                                                    |
-| **Risco**             | Baixo                                                   |
-| **Pre-condições / Suposições** | 1. O Secretário está com o sistema iniciado na tela principal. |
-| **Trigger**           | Mudanças nos dados da Entidade são notificados ao Secretário. |
-| **Fluxo de Eventos**  | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;<br>2. O Sistema exibe a tela de atualização de entidades;<br>3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada;<br>4. O Sistema exibe os dados da Entidade a ser atualizada;<br>5. O Secretário fornece os novos dados da Entidade;<br>6. O Secretário seleciona a opção “Atualizar Dados”;<br>7. O Sistema confirma a atualização dos dados da Entidade; |
-| **Fluxo Alternativo** | 3.a O Secretário não sabe o número de registro da Entidade<br>3.a.1 O Secretário seleciona a opção “Procurar Entidade”;<br>3.a.2 O Sistema mostra a tela de busca de entidades;<br>3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>3.a.4 O Secretário seleciona a opção “Buscar”;<br>3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando;<br>3.a.6 O Secretário seleciona a Entidade que está procurando.<br>6.a Dados inválidos foram fornecidos<br>6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>6.a.2 Retorna para o passo 3.<br>6.b Dados obrigatórios não foram fornecidos<br>6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>6.b.2 Retorna para o passo 3. |
-| **Pós-condições**     | -                                                       |
-| **Requisitos não funcionais relacionados** | E1-1. Usabilidade<br>E1-2. Integridade de Dados |
