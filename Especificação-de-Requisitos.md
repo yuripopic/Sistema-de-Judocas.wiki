@@ -22,7 +22,7 @@ Durante as entrevistas foram identificados os seguintes stakeholders:
 | SGBD                 | Sistema Gerenciador de Banco de Dados      |
 | RF                   | Requisito Funcional                        |
 | RNF                  | Requisito Não Funcional                    |
-| Banco de Dados Embarcado | Banco de dados embutido na aplicação   |
+| Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte  |
 | GUI                  | Interface Gráfica de Usuário (Graphic User Interface) |
 
 # 2 Restrições
