@@ -97,9 +97,10 @@ Fornece informações para cadastro, sem interação direta com o sistema.
 
 ## 4.4 Aplicações
 
-| Nome da Aplicação | Descrição | Casos de Uso |
-|-------------------|-----------|--------------|
-| FPIJ-App          | Aplicação desktop para gerenciar filiados e entidades. | E1 - E15 |
+| Nome da Aplicação | Descrição |
+|-------------------|-----------|
+| FPIJ-App          | Aplicação desktop para gerenciar filiados e entidades.|
+| FPIJ-App          | Utiliza   os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15|
 
 ## 4.5 Requisitos Detalhados de Casos de Uso
 
