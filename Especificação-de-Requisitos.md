@@ -116,4 +116,4 @@ Este sistema não demanda grande capacidade de processamento.
 
 | Cód. do Requisito | Descrição |
 |-------------------|-----------|
-| E1-101            | *Em branco (preencher futuramente)* |
+| E1-101            | jklç      |
