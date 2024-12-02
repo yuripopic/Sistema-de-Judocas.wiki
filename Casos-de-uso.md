@@ -1,6 +1,7 @@
 ## 1. DIAGRAMA DE CASOS DE USO
 
-![Diagrama caso de uso](https://github.com/user-attachments/assets/74a6bcbd-2ca9-4da7-8330-d06a43693d14)
+
+![Diagrama caso de uso](https://github.com/yuripopic/Sistema-de-Judocas/blob/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 ## 2. ESPECIFICAÇÕES DE CASO DE USO
 
