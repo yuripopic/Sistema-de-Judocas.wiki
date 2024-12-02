@@ -105,7 +105,7 @@ Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
 Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
 Dados Aluno | Válido | Válido | Inválido | Incompleto
-Pós-condição | Atualização confirmada. | O sistema retorna resultados obtidos | Erro: Dados inválidos.<br> Solicita correção dos dados | Erro: Dados incompletos.<br> Solicita dados obrigatórios
+Pós-condição | Atualização confirmada. | O sistema retorna resultados obtidos | Erro: Dados inválidos. <br> Solicita correção dos dados | Erro: Dados incompletos. <br> Solicita dados obrigatórios
 
 ## Roteiro de teste
 
@@ -218,7 +218,32 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.4.a</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 7.a</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 7.b</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
@@ -280,7 +305,32 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
@@ -343,7 +393,22 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
@@ -379,7 +444,27 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
@@ -425,7 +510,32 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
@@ -491,7 +601,22 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Cenário
 
-
+<table>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</table>
 
 ## Tabela de Decisão
 
