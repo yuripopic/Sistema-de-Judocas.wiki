@@ -79,6 +79,9 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
 
 ## 4.3 Casos de Uso
 
+E = Essêncial <br>
+H = Opcional (Se houver tempo)
+
 Nome do Caso de Uso | Prioridade | Nº | Descrição
 -- | -- | -- | --
 Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema
