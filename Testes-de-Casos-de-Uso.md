@@ -36,8 +36,22 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção d
 
 ***
 
+# Caso de uso E2 – Atualizar Aluno 
 
-# Caso de uso E2 - Buscar Aluno 
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
+
+***
+
+# Caso de uso E4 - Buscar Aluno 
 
 ### Tabela de Cenário
 
@@ -72,39 +86,7 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 ***
 
 
-# Caso de uso E3 – Atualizar Aluno 
-
-### Tabela de Cenário
-
-
-
-### Tabela de Decisão
-
-
-
-### Roteiro de teste
-
-
-***
-
-
-# Caso de uso E4 – Adicionar Professor 
-
-### Tabela de Cenário
-
-
-
-### Tabela de Decisão
-
-
-
-### Roteiro de teste
-
-
-***
-
-
-# Caso de uso E5 – Buscar Professor
+# Caso de uso E5 – Adicionar Professor 
 
 ### Tabela de Cenário
 
@@ -136,7 +118,7 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 ***
 
 
-# Caso de uso E7 – Adicionar Entidade
+# Caso de uso E8 – Buscar Professor
 
 ### Tabela de Cenário
 
@@ -152,7 +134,7 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 ***
 
 
-# Caso de uso E8 – Buscar Entidade
+# Caso de uso E9 – Adicionar Entidade
 
 ### Tabela de Cenário
 
@@ -168,7 +150,23 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 ***
 
 
-# Caso de uso E9 – Atualizar Entidade
+# Caso de uso E10 – Atualizar Entidade
+
+### Tabela de Cenário
+
+
+
+### Tabela de Decisão
+
+
+
+### Roteiro de teste
+
+
+***
+
+
+# Caso de uso E12 – Buscar Entidade
 
 ### Tabela de Cenário
 
