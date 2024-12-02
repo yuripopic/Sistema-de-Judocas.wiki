@@ -39,10 +39,10 @@ Deve-se preferir a utilização de um SGBD embarcado, para que o usuário não p
 # 3 Riscos
 
 ## 3.1 Riscos Tecnológicos
-Os principais riscos envolvem a migração de dados, com potenciais conflitos de generalização e de tipos de dados, considerando que a aplicação atual é baseada no Microsoft Access. O sistema proposto deverá utilizar um SGBD livre adequado às necessidades da Federação. A adaptação pode impactar o prazo de entrega.
+O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega.
 
 ## 3.2 Riscos de Habilidades e Recursos
-Embora os desenvolvedores tenham familiaridade com Java, eles não têm experiência prévia em migração de dados de tabelas não normalizadas.
+Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas.
 
 # 4 Requisitos Funcionais
 
@@ -62,18 +62,20 @@ Embora os desenvolvedores tenham familiaridade com Java, eles não têm experiê
 
 | Nome do Ator | Descrição |
 |--------------|-----------|
-| **Secretário** | Utiliza o sistema para cadastrar alunos, professores, entidades e emitir carteiras de filiados. |
-| **Professor**  | Fornece dados ao Secretário para cadastro e recebe a carteira de filiado. |
-| **Aluno**      | Fornece dados ao Secretário para cadastro e recebe a carteira de filiado. |
+| **Secretário** | Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados. |
+| **Professor**  | Informa seus dados para que o Secretário possa cadastrá-lo; Recebe a carteira de filiado gerada pelo sistema. |
+| **Aluno**      | Informa seus dados para que o Secretário possa cadastrá-lo; Recebe a carteira de filiado gerada pelo sistema. |
 
 ### 4.2.1 Ator: Secretário
-Responsável pelo uso direto do sistema. Requer nível de escolaridade equivalente ao Ensino Médio e familiaridade com o sistema operacional Microsoft Windows.
+Esta pessoa é responsável pela utilização direta do sistema, cadastrando alunos, professores, entidades e emitindo carteira de filiados.
+
+A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um grau equivalente ao Ensino Médio. Mas é preciso que tenha familiaridade com o sistema operacional Microsoft Windows, além de habilidades de digitação. Esta pessoa será treinada para utilizar o sistema.
 
 ### 4.2.2 Ator: Professor
-Fornece informações para cadastro, sem interação direta com o sistema.
+Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada.
 
 ### 4.2.3 Ator: Aluno
-Fornece informações para cadastro, sem interação direta com o sistema.
+Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada.
 
 ## 4.3 Casos de Uso
 
@@ -106,9 +108,9 @@ Relatório de Aniversariantes | H | 15 | Permite a emissão de relatório do fil
 
 | Cód. do Requisito | Descrição |
 |-------------------|-----------|
-| E1-1 | Permite ao Secretário inserir, buscar, editar e deletar Alunos. |
-| E2-1 | Permite ao Secretário inserir, buscar, editar e deletar Professores. |
-| E3-1 | Permite ao Secretário inserir, buscar, editar e deletar Entidades. |
+| E1-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos |
+| E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores |
+| E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades |
 
 # 5 Requisitos Não-Funcionais
 
