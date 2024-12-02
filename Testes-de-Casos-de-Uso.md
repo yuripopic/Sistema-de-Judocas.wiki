@@ -68,7 +68,7 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção d
 
 # Caso de uso E2 – Atualizar Aluno 
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 <table>
   <tr>
@@ -98,7 +98,7 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção d
 </table>
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 Cenário | 1 | 2 | 3 | 4
@@ -107,7 +107,7 @@ Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
 Dados Aluno | Válido | Válido | Inválido | Incompleto
 Pós-condição | Atualização confirmada. | O sistema retorna resultados obtidos | Erro: Dados inválidos.<br> Solicita correção dos dados | Erro: Dados incompletos.<br> Solicita dados obrigatórios
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Atualização de Dados do Aluno com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -163,7 +163,7 @@ Pós-condição | Atualização confirmada. | O sistema retorna resultados obtid
 
 # Caso de uso E4 - Buscar Aluno 
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 <table>
   <tr>
@@ -182,7 +182,7 @@ Pós-condição | Atualização confirmada. | O sistema retorna resultados obtid
   </tr>
 </table>
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 Cenários | 1 | 2
@@ -190,7 +190,7 @@ Cenários | 1 | 2
 Dados Aluno | Encontrado | Não encontrado
 Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Busca de Aluno com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -216,15 +216,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E5 – Adicionar Professor 
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Cadastro de Professor com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -278,15 +278,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E6 – Atualizar Professor
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Atualização de Professor com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -341,15 +341,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E8 – Buscar Professor
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Pesquisa de Professor com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -377,15 +377,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E9 – Adicionar Entidade
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Cadastro de Entidade com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -423,15 +423,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E10 – Atualizar Entidade
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Atualização de Entidade com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
@@ -489,15 +489,15 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 # Caso de uso E12 – Buscar Entidade
 
-### Tabela de Cenário
+## Tabela de Cenário
 
 
 
-### Tabela de Decisão
+## Tabela de Decisão
 
 
 
-### Roteiro de teste
+## Roteiro de teste
 
 ### Cenário 1 - Busca de Entidade com Sucesso
 1. Assegure que o sistema foi iniciado e está na tela principal.
