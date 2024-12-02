@@ -77,23 +77,23 @@ Fornece informações para cadastro, sem interação direta com o sistema.
 
 ## 4.3 Casos de Uso
 
-| Nome do Caso de Uso        | Prioridade | Nº  | Descrição |
-|----------------------------|------------|-----|-----------|
-| Adicionar Aluno            | Essencial  | 1   | Permite ao Secretário adicionar um novo aluno. |
-| Atualizar Aluno            | Essencial  | 2   | Permite ao Secretário atualizar dados de um aluno. |
-| Apagar Aluno               | Essencial  | 3   | Permite ao Secretário apagar o registro de um aluno. |
-| Buscar Aluno               | Essencial  | 4   | Permite buscar dados de alunos pelo número de registro. |
-| Adicionar Professor        | Essencial  | 5   | Permite ao Secretário adicionar um novo professor. |
-| Atualizar Professor        | Essencial  | 6   | Permite ao Secretário atualizar dados de um professor. |
-| Apagar Professor           | Essencial  | 7   | Permite ao Secretário apagar o registro de um professor. |
-| Buscar Professor           | Essencial  | 8   | Permite buscar dados de professores pelo número de registro. |
-| Adicionar Entidade         | Essencial  | 9   | Permite adicionar uma nova entidade. |
-| Atualizar Entidade         | Essencial  | 10  | Permite atualizar dados de uma entidade. |
-| Apagar Entidade            | Essencial  | 11  | Permite apagar o registro de uma entidade. |
-| Buscar Entidade            | Essencial  | 12  | Permite buscar dados de uma entidade pelo CNPJ. |
-| Emitir Relatórios          | Alto Valor | 13  | Emite relatórios de Alunos, Professores e Entidades. |
-| Emitir Carteira de Filiado | Alto Valor | 14  | Emite carteiras de filiação (primeira ou segunda via). |
-| Relatório de Aniversariantes | Alto Valor | 15 | Emite relatório de filiados aniversariantes do mês. |
+Nome do Caso de Uso | Prioridade | Nº | Descrição
+-- | -- | -- | --
+Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema
+Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno
+Apagar Aluno | E | 3 | Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno
+Buscar Aluno | E | 4 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro
+Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema
+Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor
+Apagar Professor | E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor
+Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro
+Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema
+Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade
+Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade
+Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ
+Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades
+Emitir Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno)
+Relatório de Aniversariantes | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente
 
 ## 4.4 Aplicações
 
