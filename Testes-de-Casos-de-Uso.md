@@ -59,7 +59,7 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção |
 2. Selecionar a opção "Cadastrar Aluno".
 3. Após o sistema exibir a tela de cadastro de alunos, o usuário deve:
    - Verificar se os campos estão vazios.
-   - Preencher os dados do aluno no sistema com dados incompletos (dados obrigatórios não fornecidos).
+   - Preencher os dados do aluno no sistema com dados incompletos.
    - Selecionar a opção "Confirmar Cadastro".
 4. Verificar se o sistema exibe o aviso sobre os dados obrigatórios não fornecidos.
 5. Verificar se o sistema retorna para a tela de "Cadastrar Aluno" para que o usuário forneça os dados obrigatórios.
@@ -183,7 +183,6 @@ Pós-condição | Atualização confirmada | O sistema retorna resultados obtido
 </table>
 
 ## Tabela de Decisão
-
 
 Cenários | 1 | 2
 -- | -- | --
@@ -340,6 +339,12 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 ## Tabela de Decisão
 
 
+Cenário | 1 | 2 | 3 | 4
+-- | -- | -- | -- | --
+Professor já foi registrado | Sim | Não | Sim | Sim 
+Dados Professor | Válido | Válido | Inválido | Incompleto
+Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita dados obrigatórios
+
 
 ## Roteiro de teste
 
@@ -425,7 +430,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 1. Assegure que o sistema foi iniciado e está na tela principal.
 2. O Secretário seleciona a opção "Pesquisar Professor".
 3. O sistema exibe a tela de busca de professores.
-4. O Secretário fornece os dados que ele sabe sobre o professor (como nome, matrícula, etc.).
+4. O Secretário fornece os dados que ele sabe sobre o professor.
 5. O Secretário seleciona a opção "Buscar".
 6. Verificar se o sistema retorna uma lista de possíveis professores que correspondem aos dados fornecidos.
 7. O Secretário seleciona o professor desejado da lista.
@@ -492,7 +497,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 2. O Professor informa dados incorretos ou inválidos sobre a entidade.
 3. O Secretário seleciona a opção "Cadastrar Entidade".
 4. O sistema exibe a tela de cadastro de entidades.
-5. O Secretário insere os dados da entidade, mas os dados fornecidos são inválidos (por exemplo, um campo de telefone com formato incorreto).
+5. O Secretário insere os dados da entidade, mas os dados fornecidos são inválidos.
 6. O Secretário seleciona a opção "Confirmar Cadastro".
 7. Verificar se o sistema informa que os dados são inválidos e solicita que sejam corrigidos.
 8. O Secretário corrige os dados e tenta a confirmação novamente.
@@ -502,7 +507,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 1. Assegure que o sistema foi iniciado e está na tela principal.
 2. O Secretário seleciona a opção "Cadastrar Entidade".
 3. O sistema exibe a tela de cadastro de entidades.
-4. O Secretário tenta registrar a entidade, mas omite dados obrigatórios (por exemplo, o nome da entidade).
+4. O Secretário tenta registrar a entidade, mas omite dados obrigatórios.
 5. O Secretário seleciona a opção "Confirmar Cadastro".
 6. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita que os dados ausentes sejam preenchidos.
 7. O Secretário fornece os dados obrigatórios e tenta a confirmação novamente.
@@ -544,7 +549,11 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 
 ## Tabela de Decisão
 
-
+Cenário | 1 | 2 | 3 | 4
+-- | -- | -- | -- | --
+Entidade tem número de registro | Sim | Não | Sim | Sim 
+Dados Entidade | Válido | Válido | Inválido | Incompleto
+Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita dados obrigatórios
 
 ## Roteiro de teste
 
@@ -554,7 +563,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 3. O sistema exibe a tela de atualização de entidades.
 4. O Secretário fornece ao sistema o número de registro da entidade a ser atualizada.
 5. O sistema exibe os dados da entidade a ser atualizada.
-6. O Secretário fornece os novos dados da entidade (como nome, endereço, etc.).
+6. O Secretário fornece os novos dados da entidade.
 7. O Secretário seleciona a opção "Atualizar Dados".
 8. Verificar se o sistema confirma que os dados da entidade foram atualizados com sucesso.
 
@@ -566,7 +575,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 4. O Secretário não sabe o número de registro da entidade.
 5. O Secretário seleciona a opção "Procurar Entidade".
 6. O sistema exibe a tela de busca de entidades.
-7. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade (como nome ou localização).
+7. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade.
 8. O Secretário seleciona a opção "Buscar".
 9. O sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.
 10. O Secretário seleciona a entidade que estava procurando.
@@ -581,7 +590,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 3. O sistema exibe a tela de atualização de entidades.
 4. O Secretário fornece ao sistema o número de registro da entidade a ser atualizada.
 5. O sistema exibe os dados da entidade.
-6. O Secretário fornece dados inválidos para atualização (por exemplo, um campo de telefone com formato errado).
+6. O Secretário fornece dados inválidos para atualização .
 7. O Secretário seleciona a opção "Atualizar Dados".
 8. Verificar se o sistema informa que os dados são inválidos e solicita correções.
 
@@ -592,7 +601,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 3. O sistema exibe a tela de atualização de entidades.
 4. O Secretário fornece ao sistema o número de registro da entidade a ser atualizada.
 5. O sistema exibe os dados da entidade.
-6. O Secretário omite dados obrigatórios (por exemplo, o nome da entidade).
+6. O Secretário omite dados obrigatórios.
 7. O Secretário seleciona a opção "Atualizar Dados".
 8. Verificar se o sistema informa que dados obrigatórios não foram fornecidos e solicita o preenchimento dos dados ausentes.
 9. O Secretário fornece os dados obrigatórios e seleciona novamente "Atualizar Dados".
@@ -626,6 +635,11 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 ## Tabela de Decisão
 
 
+Cenário | 1 | 2
+-- | -- | --
+Dados Entidade | Encontrados | Não encontrados
+Pós-condição | O sistema retorna resultados obtidos | O sistema retorna que nenhuma entidade foi encontrada
+
 
 ## Roteiro de teste
 
@@ -633,7 +647,7 @@ Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afilia
 1. Assegure que o sistema foi iniciado e está na tela principal.
 2. O Secretário seleciona a opção "Pesquisar Entidades".
 3. O sistema exibe a tela de busca de entidades.
-4. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade (como nome, localidade, ou outros dados).
+4. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade.
 5. O Secretário seleciona a opção "Buscar".
 6. O sistema retorna uma lista de possíveis entidades que o Secretário estava procurando.
 7. Verifique se as entidades listadas correspondem aos dados fornecidos pelo Secretário.
