@@ -105,7 +105,7 @@ Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
 Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
 Dados Aluno | Válido | Válido | Inválido | Incompleto
-Pós-condição | Atualização confirmada. | O sistema retorna resultados obtidos | Erro: Dados inválidos. <br> Solicita correção dos dados | Erro: Dados incompletos. <br> Solicita dados obrigatórios
+Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita dados obrigatórios
 
 ## Roteiro de teste
 
@@ -188,7 +188,7 @@ Pós-condição | Atualização confirmada. | O sistema retorna resultados obtid
 Cenários | 1 | 2
 -- | -- | --
 Dados Aluno | Encontrado | Não encontrado
-Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
+Pós-condição | Exibe dados encontrados | Erro: Nenhum aluno foi encontrado
 
 ## Roteiro de teste
 
@@ -247,6 +247,11 @@ Pós-condição | Exibe dados | Erro: Nenhum aluno foi encontrado
 
 ## Tabela de Decisão
 
+Cenário | 1 | 2 | 3 | 4
+-- | -- | -- | -- | --
+Professor já foi registrado | Sim | Sim | Não | Não
+Dados Professor | Válido | Inválido | Inválido | Incompleto
+Pós-condição | Cadastro confirmado <br> Informa número da carteira de afiliado | O sistema informa que nenhum professor foi encontrado com os dados fornecidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita fornecimento dos dados
 
 
 ## Roteiro de teste
