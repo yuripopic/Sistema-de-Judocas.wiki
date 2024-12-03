@@ -103,7 +103,7 @@ Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção |
 
 Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
-Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
+Número de Registro informado | Sim | Não | Sim | Sim 
 Dados Aluno | Válido | Válido | Inválido | Incompleto
 Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
@@ -249,7 +249,7 @@ Pós-condição | Exibe dados encontrados | Erro: Nenhum aluno foi encontrado
 
 Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
-Professor já foi registrado | Sim | Sim | Não | Não
+Professor registrado | Sim | Sim | Não | Não
 Dados Professor | Válido | Inválido | Inválido | Incompleto
 Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afiliado | Informa que nenhum professor foi encontrado | Erro: Dados inválidos <br> Solicita correção | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
