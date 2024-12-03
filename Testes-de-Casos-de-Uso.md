@@ -29,7 +29,7 @@
 Cenários | 1 | 2 | 3
 -- | -- | -- | --
 Dados Aluno | Válido | Inválido | Incompleto
-Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
+Pós-condição | Cadastrado | Erro: Dados inválidos <br> Solicita correção | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
 ## Roteiro de teste
 
@@ -105,7 +105,7 @@ Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
 Nº de Registro do Aluno | Informado | Não informado | Informado | Informado
 Dados Aluno | Válido | Válido | Inválido | Incompleto
-Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita dados obrigatórios
+Pós-condição | Atualização confirmada | O sistema retorna resultados obtidos | Erro: Dados inválidos <br> Solicita correção | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
 ## Roteiro de teste
 
@@ -251,7 +251,7 @@ Cenário | 1 | 2 | 3 | 4
 -- | -- | -- | -- | --
 Professor já foi registrado | Sim | Sim | Não | Não
 Dados Professor | Válido | Inválido | Inválido | Incompleto
-Pós-condição | Cadastro confirmado <br> Informa número da carteira de afiliado | O sistema informa que nenhum professor foi encontrado com os dados fornecidos | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita fornecimento dos dados
+Pós-condição | Cadastro confirmado <br> Retorna número da carteira de afiliado | Informa que nenhum professor foi encontrado | Erro: Dados inválidos <br> Solicita correção | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
 
 ## Roteiro de teste
