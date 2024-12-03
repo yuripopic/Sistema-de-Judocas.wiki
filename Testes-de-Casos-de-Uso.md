@@ -422,7 +422,10 @@ Pós-condição | Atualização confirmada | O sistema retorna resultados obtido
 
 ## Tabela de Decisão
 
-
+Cenário | 1 | 2
+-- | -- | --
+Dados Professor | Encontrado | Não encontrado
+Pós-condição | O sistema retorna resultados obtidos | O sistema retorna que nenhum professor foi encontrado
 
 ## Roteiro de teste
 
@@ -478,7 +481,10 @@ Pós-condição | Atualização confirmada | O sistema retorna resultados obtido
 
 ## Tabela de Decisão
 
-
+Cenário | 1 | 2 | 3
+-- | -- | -- | --
+Dados Entidade | Válido | Inválido | Incompleto
+Pós-condição | Cadastro confirmado | Erro: Dados inválidos <br> Solicita correção dos dados | Erro: Dados incompletos <br> Solicita preenchimento dos campos obrigatórios
 
 ## Roteiro de teste
 
